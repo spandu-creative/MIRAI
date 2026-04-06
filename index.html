@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIRA - Medical Intelligence Robotic Automation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>MIRA</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#automations">Automations</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#roi">ROI Calculator</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-outline">Login</button>
+                    <button class="btn btn-primary">Request Demo</button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Intelligent Healthcare <span class="gradient-text">Automation, Unattended</span></h1>
+                    <p>AI + RPA working 24/7 for your practice. Automate clinical and administrative workflows without any manual intervention.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large">Watch Demo <i class="fas fa-play-circle"></i></button>
+                        <button class="btn btn-outline btn-large">Get Started <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="dashboard-preview">
+                        <div class="preview-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="preview-title">MIRA Dashboard</span>
+                        </div>
+                        <div class="preview-content">
+                            <div class="metric-card">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <span class="metric-value">1,247</span>
+                                    <span class="metric-label">Tasks Today</span>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <i class="fas fa-robot"></i>
+                                <div>
+                                    <span class="metric-value">8</span>
+                                    <span class="metric-label">Active Automations</span>
+                                </div>
+                            </div>
+                            <div class="metric-card">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <span class="metric-value">156</span>
+                                    <span class="metric-label">Patients</span>
+                                </div>
+                            </div>
+                            <div class="activity-feed">
+                                <div class="activity-item">
+                                    <i class="fas fa-file-medical"></i>
+                                    <span>MyMedicare Registration completed</span>
+                                    <span class="time">12:34</span>
+                                </div>
+                                <div class="activity-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email automation sent to 24 patients</span>
+                                    <span class="time">12:30</span>
+                                </div>
+                                <div class="activity-item">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <span>Billing error detected & flagged</span>
+                                    <span class="time">12:25</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Automation Pillars Section -->
+    <section id="automations" class="automations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Automate</span>
+                <h2>8 Key Automation Pillars</h2>
+                <p>Comprehensive automation solutions for modern healthcare practices</p>
+            </div>
+            <div class="automation-grid">
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>MyMedicare Registration</h3>
+                    <p>Automated patient registration and verification with Medicare</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Email Communication</h3>
+                    <p>Intelligent email automation for patient communication</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Billing Error Management</h3>
+                    <p>Real-time detection and correction of billing discrepancies</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Test Result Notifications</h3>
+                    <p>Instant patient alerts for completed test results</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Post-Visit Feedback</h3>
+                    <p>Automated collection and analysis of patient feedback</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-times"></i>
+                    </div>
+                    <h3>No-Show Management</h3>
+                    <p>Intelligent appointment reminder and no-show tracking</p>
+                </div>
+                <div class="automation-card">
+                    <div class="card-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Intelligent Engagement</h3>
+                    <p>AI-powered patient engagement and follow-ups</p>
+                </div>
+                <div class="automation-card highlight">
+                    <div class="card-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Custom Solutions</h3>
+                    <p>Tailored automation solutions for specific needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Real-time Monitoring</span>
+                <h2>Live Automation Dashboard</h2>
+                <p>Watch your practice run itself in real-time</p>
+            </div>
+            <div class="dashboard-container">
+                <div class="dashboard-sidebar">
+                    <div class="status-panel">
+                        <h4>System Status</h4>
+                        <div class="status-item">
+                            <span>All Systems</span>
+                            <span class="status-badge operational">Operational</span>
+                        </div>
+                        <div class="status-item">
+                            <span>Last Sync</span>
+                            <span class="time">2 sec ago</span>
+                        </div>
+                        <div class="status-item">
+                            <span>Active Automations</span>
+                            <span class="status-count">8/8</span>
+                        </div>
+                    </div>
+                    <div class="menu-panel">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li class="active"><i class="fas fa-home"></i> Home</li>
+                            <li><i class="fas fa-chart-bar"></i> Analytics</li>
+                            <li><i class="fas fa-robot"></i> Automations</li>
+                            <li><i class="fas fa-user-injured"></i> Patients</li>
+                            <li><i class="fas fa-credit-card"></i> Billing</li>
+                            <li><i class="fas fa-envelope"></i> Communications</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dashboard-main">
+                    <div class="dashboard-header">
+                        <h3>Welcome back, Dr. Sarah</h3>
+                        <div class="user-controls">
+                            <i class="fas fa-bell"></i>
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </div>
+                    <div class="summary-cards">
+                        <div class="summary-card">
+                            <div class="card-value">24</div>
+                            <div class="card-label">New Patients</div>
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="summary-card">
+                            <div class="card-value">8</div>
+                            <div class="card-label">No-Shows</div>
+                            <i class="fas fa-calendar-times"></i>
+                        </div>
+                        <div class="summary-card">
+                            <div class="card-value">156</div>
+                            <div class="card-label">Billing Errors</div>
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                    </div>
+                    <div class="activity-timeline">
+                        <h4>Recent Activity</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <i class="fas fa-check-circle success"></i>
+                                <div>
+                                    <p>MyMedicare registration completed for John Doe</p>
+                                    <small>2 minutes ago</small>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <i class="fas fa-envelope info"></i>
+                                <div>
+                                    <p>Email automation sent to 24 patients</p>
+                                    <small>5 minutes ago</small>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <i class="fas fa-exclamation-triangle warning"></i>
+                                <div>
+                                    <p>Billing discrepancy detected in patient #4452</p>
+                                    <small>8 minutes ago</small>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <i class="fas fa-flask success"></i>
+                                <div>
+                                    <p>Test results notification sent to 12 patients</p>
+                                    <small>12 minutes ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MIRA ROBOT SECTION -->
+<section class="section">
+
+<h2>MIRA Surgical Robotics Platform</h2>
+
+<div class="mira-center">
+
+<img src="https://virtualincision.com/wp-content/uploads/2023/10/VIC-Cart-ISO-e1696966320478.png" alt="MIRA Robot">
+
+<img src="https://virtualincision.com/wp-content/uploads/2023/10/VIC-Console-ISO-e1696966345222.png">
+
+<p>
+The MIRA surgical robotic system developed by Virtual Incision represents the next
+generation of minimally invasive surgical robotics. The compact design allows
+surgeons to perform precise procedures with enhanced dexterity and control.
+</p>
+
+</div>
+
+</section>
+
+    <!-- ROI Calculator Section -->
+    <section id="roi" class="roi-calculator">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">ROI Calculator</span>
+                <h2>See Your Practice's Savings</h2>
+                <p>Calculate how many hours MIRA saves your practice</p>
+            </div>
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <h3>Your Practice Details</h3>
+                    <div class="form-group">
+                        <label>Patients per day</label>
+                        <input type="range" id="patientRange" min="0" max="200" value="50">
+                        <span id="patientValue">50 patients</span>
+                    </div>
+                    <div class="form-group">
+                        <label>Staff members</label>
+                        <input type="range" id="staffRange" min="1" max="20" value="5">
+                        <span id="staffValue">5 staff</span>
+                    </div>
+                    <button class="btn btn-primary" id="calculateROI">Calculate Savings</button>
+                </div>
+                <div class="calculator-results" id="roiResults">
+                    <div class="result-card">
+                        <h4>Monthly Time Saved</h4>
+                        <div class="result-value">240 hours</div>
+                        <p>That's 30 full work days!</p>
+                    </div>
+                    <div class="result-card">
+                        <h4>Annual Cost Savings</h4>
+                        <div class="result-value">$72,000</div>
+                        <p>Based on average admin salary</p>
+                    </div>
+                    <div class="result-card">
+                        <h4>Efficiency Increase</h4>
+                        <div class="result-value">85%</div>
+                        <p>In administrative tasks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-robot"></i>
+                        <span>MIRA</span>
+                    </div>
+                    <p>Medical Intelligence Robotic Automation</p>
+                    <p class="footer-tagline">Let AI handle the paperwork while you handle the care</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#automations">Automations</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#roi">ROI Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> info@mirahealth.ai</p>
+                    <p><i class="fas fa-phone"></i> 1-800-MIRA-AI</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MIRA Healthcare Automation. All rights reserved.</p>
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    All Systems Automated
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
